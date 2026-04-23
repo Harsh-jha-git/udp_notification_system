@@ -29,3 +29,9 @@ python src/udp_core.py
 
 - The source files now live in `src/` instead of `files(2)/`.
 - Adjust the entrypoint if your project uses a different startup script.
+
+## Contributors
+
+- Harsh Jha
+- Dwijesh Krishna G
+- Chirag Arun Yadwad
